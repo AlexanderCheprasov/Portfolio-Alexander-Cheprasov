@@ -82,6 +82,15 @@ export default async function RootLayout({
   return (
     <html lang="ru">
       <head>
+        <link
+          rel="preload"
+          as="image"
+          type="image/webp"
+          href="/assets/portrait-alexander-cheprasov-hero.webp"
+          imageSrcSet="/assets/portrait-alexander-cheprasov-hero-900.webp 900w, /assets/portrait-alexander-cheprasov-hero.webp 1417w"
+          imageSizes="(max-width: 900px) 145vw, 820px"
+          fetchPriority="high"
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link

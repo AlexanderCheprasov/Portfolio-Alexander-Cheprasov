@@ -1,4 +1,3 @@
-import Image from "next/image";
 import ProjectsSlider from "./ProjectsSlider";
 import Signature from "./Signature";
 
@@ -23,7 +22,20 @@ export default function Home() {
         <header className="header page-pad"><a className="brand" href="/"><img src="/favicon.png" alt="" width={18} height={18}/><span>Александр Чепрасов</span></a><a className="pill resume" href="https://disk.yandex.ru/i/RRSJTdKSwsgKQA?download=1" download target="_blank" rel="noreferrer">Резюме <b>→</b></a></header>
         <div className="hero-stage page-pad">
           <div className="socials" aria-label="Социальные сети">{socials.map(([className, label, href]) => <a key={className} className={`social ${className}`} aria-label={label} href={href} target="_blank" rel="noopener noreferrer"><SocialIcon name={className}/></a>)}</div>
-          <div className="portrait-frame"><Image className="portrait" src="/assets/portrait-alexander-cheprasov-cutout-v2.png" alt="Александр Чепрасов" width={1417} height={1110} priority/></div>
+          <div className="portrait-frame">
+            <img
+              className="portrait"
+              src="/assets/portrait-alexander-cheprasov-hero.webp"
+              srcSet="/assets/portrait-alexander-cheprasov-hero-900.webp 900w, /assets/portrait-alexander-cheprasov-hero.webp 1417w"
+              sizes="(max-width: 900px) 145vw, 820px"
+              alt="Александр Чепрасов"
+              width={1417}
+              height={1110}
+              loading="eager"
+              fetchPriority="high"
+              decoding="sync"
+            />
+          </div>
           <div className="hero-copy"><div className="availability"><i/> Открыт для новых проектов</div><h1>Создаю системы,<br/>которые объединяют людей<br/>и двигают дела вперёд.</h1></div>
           <aside className="intro" id="contacts"><p>Продакт-менеджер и сооснователь IT-проектов в сфере продуктивности и нетворкинга. Помогаю командам выстраивать процессы и доводить идеи до результата.</p><a className="pill" href="mailto:work@alexandercheprasov.aleeas.com?subject=%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%20%D0%A7%D0%B5%D0%BF%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0">Написать мне</a></aside>
         </div>
