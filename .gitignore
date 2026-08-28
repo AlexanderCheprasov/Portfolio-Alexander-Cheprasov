@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build and runtime output
+dist/
+.next/
+.vinext/
+.wrangler/
+.npm-cache/
+*.tsbuildinfo
+
+# Generated REG.RU packages
+reg-ru-upload*/
+reg-ru-upload*.zip
+
+# Local working artifacts
+work/
+
+# Local configuration and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
