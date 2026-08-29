@@ -4,6 +4,15 @@ import { useEffect } from "react";
 
 const COUNTER_ID = 112026673;
 
+const REFERRALS = {
+  "tg-profile": { source: "telegram", medium: "social", content: "profile" },
+  "tg-channel": { source: "telegram", medium: "social", content: "channel" },
+  "vk-profile": { source: "vk", medium: "social", content: "profile" },
+  "vk-group": { source: "vk", medium: "social", content: "group" },
+  pomodoro: { source: "pomodoro_lifekpi", medium: "referral", content: "app" },
+  million38: { source: "million38", medium: "referral", content: "website" },
+} as const;
+
 type Ym = (counterId: number, method: string, ...args: unknown[]) => void;
 
 declare global {
@@ -22,6 +31,21 @@ function getGoal(anchor: HTMLAnchorElement) {
   if (/^\/(itmode|million38|projects\/lifekpi|sql-platform)(?:$|[?#])/.test(href)) return "project_open";
 
   return null;
+}
+
+function getReferralParams(search: string) {
+  const ref = new URLSearchParams(search).get("ref")?.toLowerCase();
+  if (!ref || !(ref in REFERRALS)) return null;
+
+  const referral = REFERRALS[ref as keyof typeof REFERRALS];
+
+  return {
+    referral_code: ref,
+    referral_source: referral.source,
+    referral_medium: referral.medium,
+    referral_campaign: "portfolio",
+    referral_content: referral.content,
+  };
 }
 
 export default function YandexMetrika() {
@@ -50,6 +74,15 @@ export default function YandexMetrika() {
         webvisor: true,
       });
       document.documentElement.dataset.yandexCounter = String(COUNTER_ID);
+    }
+
+    const referralParams = getReferralParams(window.location.search);
+    if (
+      referralParams &&
+      document.documentElement.dataset.yandexReferral !== referralParams.referral_code
+    ) {
+      window.ym(COUNTER_ID, "params", referralParams);
+      document.documentElement.dataset.yandexReferral = referralParams.referral_code;
     }
 
     const onClick = (event: MouseEvent) => {
