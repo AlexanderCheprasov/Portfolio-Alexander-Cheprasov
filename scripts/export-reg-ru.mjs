@@ -14,6 +14,7 @@ const pages = [
   ["/million38", "million38/index.html"],
   ["/projects/lifekpi", "projects/lifekpi/index.html"],
   ["/sql-platform", "sql-platform/index.html"],
+  ["/questions", "questions/index.html"],
 ];
 
 function assertOutputPathIsSafe() {

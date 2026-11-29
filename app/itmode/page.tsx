@@ -3,12 +3,13 @@ import Image from "next/image";
 import styles from "./page.module.css";
 import { getSiteOrigin } from "../site-url";
 import ContactSocials from "../ContactSocials";
+import ScreenshotGallery from "./ScreenshotGallery";
 
 const title = "ITmode — фокус и сообщество IT-людей | Александр Чепрасов";
 const description = "ITmode помогает IT-специалистам удерживать фокус, работать с бинауральными ритмами, участвовать в лигах и отслеживать прогресс.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const canonical = `${await getSiteOrigin()}/itmode`;
+  const canonical = `${await getSiteOrigin()}/itmode/`;
 
   return {
     title,
@@ -49,19 +50,13 @@ export default function ItmodeProjectPage() {
       </header>
 
       <article className={styles.article}>
-        <p className={styles.eyebrow}>IT-ПРОДУКТ · МОБИЛЬНОЕ ПРИЛОЖЕНИЕ</p>
+        <p className={styles.eyebrow}>IT-ПРОДУКТ · КРОССПЛАТФОРМЕННОЕ ПРИЛОЖЕНИЕ</p>
         <div className={styles.titleRow}>
           <Image className={styles.titleIcon} src="/assets/itmode/itmode-icon.png" width={80} height={80} alt="" priority />
           <h1>ITmode — фокус и сообщество IT-людей</h1>
         </div>
 
-        <section className={styles.videoSection} aria-label="Видео о ITmode">
-          <div className={styles.poster}>
-            <Image src="/assets/itmode/itmode-focus-people-video-poster.png" alt="Заставка будущего видео о приложении ITmode" fill sizes="(max-width: 700px) 100vw, 680px" priority />
-            <span className={styles.play} aria-hidden="true">▶</span>
-            <span className={styles.posterLabel}>Видео скоро появится</span>
-          </div>
-        </section>
+        <ScreenshotGallery />
 
         <section className={styles.about} aria-labelledby="about-title">
           <p className={styles.sectionNumber}>01</p>
@@ -72,7 +67,7 @@ export default function ItmodeProjectPage() {
             <a className={styles.externalLink} href="https://itmode.app/en/" target="_blank" rel="noreferrer">Открыть ITmode <span>↗</span></a>
             <div className={styles.storeLinks} aria-label="Скачать ITmode">
               <a className={styles.storeLink} href="https://play.google.com/store/apps/details?id=com.rozhkov.itdoo" target="_blank" rel="noopener noreferrer">Google Play <span>↗</span></a>
-              <a className={styles.storeLink} href="https://apps.apple.com/en/app/id6759052262" target="_blank" rel="noopener noreferrer">App Store <span>↗</span></a>
+              <a className={styles.storeLink} href="https://apps.apple.com/us/app/itmode-focus-people/id6759052262" target="_blank" rel="noopener noreferrer">App Store <span>↗</span></a>
             </div>
             <div className={styles.contactActions}>
               <a className={styles.contactLink} href="mailto:work@alexandercheprasov.aleeas.com?subject=%D0%A1%D0%BE%D1%82%D1%80%D1%83%D0%B4%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE%20%D0%BF%D0%BE%20ITmode">Обсудить сотрудничество <span>→</span></a>

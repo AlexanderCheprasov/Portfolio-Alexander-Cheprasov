@@ -9,7 +9,7 @@ const title = "Онлайн-платформа для изучения SQL | А�
 const description = "Дипломный проект Александра Чепрасова — онлайн-платформа для изучения SQL, успешно внедрённая в Иркутском авиационном техникуме.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const canonical = `${await getSiteOrigin()}/sql-platform`;
+  const canonical = `${await getSiteOrigin()}/sql-platform/`;
 
   return {
     title,

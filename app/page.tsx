@@ -36,11 +36,15 @@ export default function Home() {
               decoding="sync"
             />
           </div>
-          <div className="hero-copy"><div className="availability"><i/> Открыт для новых проектов</div><h1>Создаю системы,<br/>которые объединяют людей<br/>и двигают дела вперёд.</h1></div>
+          <div className="hero-copy"><div className="availability"><i/> Открыт для новых проектов</div><h1>Идеи становятся<br/>сильнее, когда их<br/>создают вместе.</h1></div>
           <aside className="intro" id="contacts"><p>Продакт-менеджер и сооснователь IT-проектов в сфере продуктивности и нетворкинга. Помогаю командам выстраивать процессы и доводить идеи до результата.</p><a className="pill" href="mailto:work@alexandercheprasov.aleeas.com?subject=%D0%A1%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0%20%D0%A7%D0%B5%D0%BF%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0">Написать мне</a></aside>
         </div>
       </section>
       <ProjectsSlider />
+      <section className="questions-entry page-pad" aria-labelledby="questions-title">
+        <h2 id="questions-title">Открытые вопросы</h2>
+        <a className="pill" href="/questions/">Посмотреть вопросы <span aria-hidden="true">↗</span></a>
+      </section>
       <footer className="footer page-pad"><small>© 2026 Александр Чепрасов. Все права защищены.</small><div><Signature /></div></footer>
     </main>
   );

@@ -9,7 +9,7 @@ const title = "МИЛЬЁН — бизнес-клуб ИРНИТУ | Алекс�
 const description = "МИЛЬЁН — студенческий бизнес-клуб ИРНИТУ: сообщество для первых проектов, команд, менторства и предпринимательского роста.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const canonical = `${await getSiteOrigin()}/million38`;
+  const canonical = `${await getSiteOrigin()}/million38/`;
 
   return {
     title,

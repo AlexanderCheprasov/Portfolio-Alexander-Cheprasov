@@ -3,14 +3,14 @@
 import { useEffect, useState, type CSSProperties } from "react";
 
 const projects = [
-  { tag: "IT-ПРОДУКТ", title: "ITmode", text: "Фокус для разработчиков.\nСообщество, лиги и прогресс\nв одном приложении.", href: "/itmode" },
-  { tag: "НЕТВОРКИНГ", title: "Бизнес-клуб\nМИЛЬЁН", text: "Собрали сообщество\nстудентов и запустили\nсовместные проекты.", href: "/million38" },
-  { tag: "ПРОДУКТИВНОСТЬ", title: "LifeKPI - система \nпродуктивности", text: "Помогаем людям держать\nфокус и измерять\nличный прогресс.", href: "/projects/lifekpi" },
+  { tag: "IT-ПРОДУКТ", title: "ITmode", text: "Фокус для разработчиков.\nСообщество, лиги и прогресс\nв одном приложении.", href: "/itmode/" },
+  { tag: "НЕТВОРКИНГ", title: "Бизнес-клуб\nМИЛЬЁН", text: "Собрали сообщество\nстудентов и запустили\nсовместные проекты.", href: "/million38/" },
+  { tag: "ПРОДУКТИВНОСТЬ", title: "LifeKPI - система \nпродуктивности", text: "Помогаем людям держать\nфокус и измерять\nличный прогресс.", href: "/projects/lifekpi/" },
   {
     tag: "ОБУЧЕНИЕ",
     title: "Онлайн-платформа\nдля изучения SQL",
     text: "Понятный путь\nк практике SQL-запросов\nдля студентов-программистов.",
-    href: "/sql-platform",
+    href: "/sql-platform/",
   },
 ] as const;
 
@@ -111,22 +111,10 @@ export default function ProjectsSlider() {
                 </>
               );
 
-              if ("href" in project && project.href) {
-                return (
-                  <a
-                    key={`${project.title}-${projectIndex}`}
-                    className="project-card"
-                    href={project.href}
-                  >
-                    {content}
-                  </a>
-                );
-              }
-
               return (
-                <article className="project-card" key={`${project.title}-${projectIndex}`}>
+                <a className="project-card" key={`${project.title}-${projectIndex}`} href={project.href}>
                   {content}
-                </article>
+                </a>
               );
             })}
           </div>

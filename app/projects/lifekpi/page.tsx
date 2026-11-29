@@ -8,7 +8,7 @@ const title = "LifeKPI — система продуктивности | Але�
 const description = "LifeKPI — система продуктивности для целей, задач, привычек и календаря с ИИ-ассистентом. Проект Александра Чепрасова.";
 
 export async function generateMetadata(): Promise<Metadata> {
-  const canonical = `${await getSiteOrigin()}/projects/lifekpi`;
+  const canonical = `${await getSiteOrigin()}/projects/lifekpi/`;
 
   return {
     title,
