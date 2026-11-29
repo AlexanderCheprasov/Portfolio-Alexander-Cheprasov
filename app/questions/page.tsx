@@ -32,7 +32,7 @@ export default function QuestionsPage() {
             <h2>{question.title}</h2><p>{question.text}</p><a href={question.url} target="_blank" rel="noopener noreferrer">Читать в Telegram <span aria-hidden="true">↗</span></a>
           </article>)}
         </section>
-        <div className={styles.closing}><div><h2>А как думаете вы?</h2><p>Можно прочитать публикации в канале и поделиться своим взглядом.</p></div><a className={styles.resume} href="https://t.me/s/alexandercheprasov" target="_blank" rel="noopener noreferrer">Открыть канал <span>↗</span></a></div>
+        <div className={styles.closing}><div><h2>А как думаете вы?</h2><p>Можно прочитать публикации в канале и поделиться своим взглядом.</p></div><a className={styles.resume} href="https://t.me/alexandercheprasov" target="_blank" rel="noopener noreferrer">Открыть канал <span>↗</span></a></div>
       </article>
       <footer className={styles.footer}><span>© 2026 Александр Чепрасов. Все права защищены.</span><a href="/">Alexander Cheprasov</a></footer>
     </main>
