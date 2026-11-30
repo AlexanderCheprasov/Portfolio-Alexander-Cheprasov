@@ -4,7 +4,7 @@
 
 **[Открыть сайт → alexandercheprasov.ru](https://alexandercheprasov.ru/)**
 
-[![Первый экран сайта Александра Чепрасова](docs/portfolio-homepage.jpg)](https://alexandercheprasov.ru/)
+[![Первый экран сайта Александра Чепрасова](docs/portfolio-homepage.png)](https://alexandercheprasov.ru/)
 
 ## Страницы
 
